@@ -229,7 +229,8 @@ export const VERIFY_CHECKS = [
   },
   {
     name: 'import boundaries',
-    runtime: 'bun',
+    // Bun's synchronous glob stalls on the Windows dependency tree; Node completes the same scan.
+    runtime: process.platform === 'win32' ? 'node' : 'bun',
     args: ['config/scripts/static-analysis/process-boundaries/check-import-boundaries.mjs'],
     inputs: [...SOURCE_ROOTS, 'config/process-host-direct-import-baseline.txt']
   },
