@@ -1,8 +1,6 @@
 # This is a RATCHET: the list may only SHRINK. Fix the reference, then prune:
 # `<file> <src/... literal>` pairs in config/, .github/ and tests/ that name no tracked file.
 # pnpm check:path-literal-ratchet --prune
-.github/workflows/agent-state-rules-publish.yml src/main/runtime/readiness-census
-.github/workflows/zcode-credential-contract.yml src/shared/windows-security-descriptor
 config/scripts/performance/session-search/session-search-tool-heavy-corpus.ts src/main/ai-vault/session-transcript-reader.ts
 config/scripts/runtime-verification/desktop-transport/run-linux-lid-sleep-assertion-docker.mjs src/main/linux-lid-sleep-assertion.ts
 config/scripts/runtime-verification/desktop-transport/run-ssh-staged-upload-reliability.mjs src/main/ssh/ssh-relay-install-namespace.test.ts
@@ -23,5 +21,3 @@ tests/e2e/cross-version-wire/released-chat-writers.ts src/main/native-chat/agent
 # Released source trees retain this actual registry; the current registry is checked first.
 tests/e2e/cross-version-wire/release-module-locations.ts src/main/runtime/rpc/methods/index.ts
 tests/e2e/cross-version-wire/release-module-locations.ts src/renderer/src/runtime/remote-runtime-terminal-multiplexer.ts
-# Release tags with flat skill owners need the restored harness beside that actual source.
-.github/workflows/release-cut.yml src/main/skills/skill-provider-runtime-roots.test.ts
